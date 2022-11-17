@@ -33,6 +33,8 @@ For compiling the Webkitty for AmigaOS 4 we have two different ways to use docke
 
 2. The second, and most prefered way to compile Webkitty for AmigaOS 4 is by using an image and creating a container to work with the code. There is a Docker image created, which you can find at [Docker hub](https://hub.docker.com/repository/docker/walkero/webkitondocker) and it contains everything needed.
 
+    You can find the repo for this image at https://github.com/walkero-gr/WebkitOnDocker
+
     To create a container based on this image run in the terminal:
 
     ```bash
