@@ -79,6 +79,8 @@ su amidev
 # Clone the repository and compile Webkitty
 git clone https://github.com/walkero-gr/webkitty.git
 cd webkitty
+make Dummy/libdummy.a
+cp Dummy/libdl.a /opt/sdk/ppc-amigaos/local/clib2/lib/
 make jscore-amigaos
 ```
 
