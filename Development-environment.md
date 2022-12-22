@@ -38,7 +38,7 @@ For compiling the Webkitty for AmigaOS 4 we have two different ways to use docke
     To create a container based on this image run in the terminal:
 
     ```bash
-    docker run -it --rm --name webkitondocker -v "${PWD}:/opt/code" -w /opt/code walkero/webkitondocker:1.0 /bin/bash
+    docker run -it --rm --name webkitondocker -v "${PWD}:/opt/code" -w /opt/code walkero/webkitondocker /bin/bash
     ```
 
     If you want to use it with **docker-compose**, you can create a *docker-compose.yml* file, with the following content:
@@ -48,7 +48,7 @@ For compiling the Webkitty for AmigaOS 4 we have two different ways to use docke
 
     services:
     webkitondocker:
-        image: 'walkero/webkitondocker:1.0'
+        image: 'walkero/webkitondocker'
         volumes:
         - './code:/opt/code'
         - ~/.ssh:/home/amidev/.ssh
