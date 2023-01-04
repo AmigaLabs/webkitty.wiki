@@ -1,4 +1,4 @@
-For the WebKit port, we set up an CI/CD pipeline that will help us with automated builds of the code based on Git events that will happen in the repository. These builds are triggered right now when a Pull Request is created and when we merge with the default branch.
+For the WebKit port, we set up a CI/CD pipeline that will help us with automated builds of the code based on Git events that will happen in the repository. These builds are triggered right now when a Pull Request is created and when we merge with the default branch.
 
 The benefits of a CI/CD are a lot:
 * When a Pull Request is created we can have an overall look at the project if the build fails and where
