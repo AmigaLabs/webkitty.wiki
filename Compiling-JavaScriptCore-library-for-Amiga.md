@@ -22,4 +22,4 @@ After that, the linker complained about libdl library. With clib2 this is not ne
 
 The next problem we faced was the missing `dprintf()` method from the clib2 (https://github.com/afxgroup/clib2/issues/76). To overcome that blockage we added the necessary methods (https://github.com/afxgroup/clib2/pull/77) and since then it was merged into clib2 beta8 branch.
 
-After all this work the JSC compiles fine with clib2 and the binaries are working quite well, but some crashes are happening that need to be investigated further (TBD). You can find some info on that at https://github.com/walkero-gr/webkitty/issues/7#issuecomment-1365112570
+After all this work the JSC compiles fine with clib2 and the binaries are working quite well, but some crashes are happening. Please find information about that at https://github.com/walkero-gr/webkitty/wiki/JavaScriptCore-Tests.
